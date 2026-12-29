@@ -21,7 +21,61 @@ geometry, animation and audio from the card while you play.
 
 These are framebuffer captures from a **real Cardputer ADV**, enlarged 3×.
 The FPS counter shows the rate at the moment each frame was captured.
-[All 15 device screenshots](Cardputer/screens/)
+[All 15 device screenshots](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/GALLERY.md)
+
+## DeckDuo firmware · VC3D on Cardputer ADV
+
+These are **desktop renders of the new DeckDuo firmware**, at 3× the native
+240 × 135 resolution. Open **4 Store** to install the game and **1 Games**
+to launch it in BinDeck.
+
+| DeckDuo home screen | GTA Vice City in the store |
+|:---:|:---:|
+| ![New DeckDuo home with Wi-Fi, Store and Remote Play](Cardputer/screens/deckduo/deckduo.png) | ![VC3D game details, data size and gallery](Cardputer/screens/deckduo/vice.png) |
+| **Installation complete** | **BinDeck library** |
+| ![Installed on microSD](Cardputer/screens/deckduo/installed.png) | ![GTA Vice City in the RAM games list](Cardputer/screens/deckduo/deck-library.png) |
+
+<details>
+<summary>More firmware screenshots: setup, Wi-Fi, game downloads and Remote Play</summary>
+
+| First run | Network clock |
+|---|---|
+| ![Language selection](Cardputer/screens/deckduo/language.png) | ![Time zone](Cardputer/screens/deckduo/clock.png) |
+| **Wi-Fi** | **DeckData connection** |
+| ![Saved network and offline mode](Cardputer/screens/deckduo/wifi.png) | ![Example pairing code](Cardputer/screens/deckduo/pair.png) |
+| **Game Store** | **Downloading game data** |
+| ![Game catalogue](Cardputer/screens/deckduo/store.png) | ![Example transfer for BRM](Cardputer/screens/deckduo/downloading.png) |
+| **Remote Play tab** | **Connect to Windows** |
+| ![Remote Play selected](Cardputer/screens/deckduo/remote-home.png) | ![Enter a PC session code](Cardputer/screens/deckduo/remote.png) |
+
+</details>
+
+<details>
+<summary>Russian menus, game details and Geometry Dash Online</summary>
+
+| Manual clock | Russian home screen |
+|---|---|
+| ![Set the time offline](Cardputer/screens/deckduo/manual.png) | ![DeckDuo in Russian](Cardputer/screens/deckduo/home-ru.png) |
+| **Russian store** | **Remote Play in Russian** |
+| ![Store navigation](Cardputer/screens/deckduo/store-ru.png) | ![Video mode and pairing](Cardputer/screens/deckduo/remote-ru.png) |
+| **Signal Grid** | **Buckshot Roulette 3D** |
+| ![Puzzle installation](Cardputer/screens/deckduo/install.png) | ![BRM details](Cardputer/screens/deckduo/roulette.png) |
+| **GTA San Andreas** | **San Andreas in Russian** |
+| ![SA-STATE details](Cardputer/screens/deckduo/san-andreas.png) | ![Russian installation screen](Cardputer/screens/deckduo/sa-ru.png) |
+| **Full-screen store preview** | **Geometry Dash settings** |
+| ![San Andreas preview](Cardputer/screens/deckduo/gallery.png) | ![Game settings](Cardputer/screens/deckduo/gd-gd-ru.png) |
+| **Quick searches** | **Level name** |
+| ![Geometry Dash filters](Cardputer/screens/deckduo/gd-search-ru.png) | ![Name search](Cardputer/screens/deckduo/gd-name.png) |
+| **Search results** | **Saved level** |
+| ![Level results](Cardputer/screens/deckduo/gd-results.png) | ![Level details](Cardputer/screens/deckduo/gd-added.png) |
+| **Playing a downloaded level** | **News** |
+| ![In-game view](Cardputer/screens/deckduo/gd-newplay.png) | ![News reader](Cardputer/screens/deckduo/gd-news.png) |
+
+</details>
+
+[All 28 firmware screenshots](https://sanekaleskandrov.github.io/screenshots/) ·
+[Галерея на русском](https://sanekaleskandrov.github.io/ru/screenshots/) ·
+[VC3D hardware tests](https://sanekaleskandrov.github.io/vice-city/)
 
 ## What runs on the handheld
 
