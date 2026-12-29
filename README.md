@@ -26,14 +26,14 @@ The FPS counter shows the rate at the moment each frame was captured.
 ## DeckDuo firmware · VC3D on Cardputer ADV
 
 These are **desktop renders of the new DeckDuo firmware**, at 3× the native
-240 × 135 resolution. Open **4 Store** to install the game and **1 Games**
-to launch it in BinDeck.
+240 × 135 resolution. Open **4 Store** to install the game. Back on the home
+screen, select Vice City with **W/S** and press **Enter**.
 
 | DeckDuo home screen | GTA Vice City in the store |
 |:---:|:---:|
 | ![New DeckDuo home with Wi-Fi, Store and Remote Play](Cardputer/screens/deckduo/deckduo.png) | ![VC3D game details, data size and gallery](Cardputer/screens/deckduo/vice.png) |
-| **Installation complete** | **BinDeck library** |
-| ![Installed on microSD](Cardputer/screens/deckduo/installed.png) | ![GTA Vice City in the RAM games list](Cardputer/screens/deckduo/deck-library.png) |
+| **Installation complete** | **Ready to play** |
+| ![Installed on microSD](Cardputer/screens/deckduo/installed.png) | ![GTA Vice City on the home screen](Cardputer/screens/deckduo/home-vc.png) |
 
 <details>
 <summary>More firmware screenshots: setup, Wi-Fi, game downloads and Remote Play</summary>
@@ -51,7 +51,7 @@ to launch it in BinDeck.
 </details>
 
 <details>
-<summary>Russian menus, game details and Geometry Dash Online</summary>
+<summary>Russian menus and game details</summary>
 
 | Manual clock | Russian home screen |
 |---|---|
@@ -62,18 +62,12 @@ to launch it in BinDeck.
 | ![Puzzle installation](Cardputer/screens/deckduo/install.png) | ![BRM details](Cardputer/screens/deckduo/roulette.png) |
 | **GTA San Andreas** | **San Andreas in Russian** |
 | ![SA-STATE details](Cardputer/screens/deckduo/san-andreas.png) | ![Russian installation screen](Cardputer/screens/deckduo/sa-ru.png) |
-| **Full-screen store preview** | **Geometry Dash settings** |
-| ![San Andreas preview](Cardputer/screens/deckduo/gallery.png) | ![Game settings](Cardputer/screens/deckduo/gd-gd-ru.png) |
-| **Quick searches** | **Level name** |
-| ![Geometry Dash filters](Cardputer/screens/deckduo/gd-search-ru.png) | ![Name search](Cardputer/screens/deckduo/gd-name.png) |
-| **Search results** | **Saved level** |
-| ![Level results](Cardputer/screens/deckduo/gd-results.png) | ![Level details](Cardputer/screens/deckduo/gd-added.png) |
-| **Playing a downloaded level** | **News** |
-| ![In-game view](Cardputer/screens/deckduo/gd-newplay.png) | ![News reader](Cardputer/screens/deckduo/gd-news.png) |
+| **Full-screen store preview** | **Selecting Vice City** |
+| ![San Andreas preview](Cardputer/screens/deckduo/gallery.png) | ![Vice City selected](Cardputer/screens/deckduo/ru-home-vc.png) |
 
 </details>
 
-[All 28 firmware screenshots](https://sanekaleskandrov.github.io/screenshots/) ·
+[Interactive firmware gallery](https://sanekaleskandrov.github.io/screenshots/) ·
 [Галерея на русском](https://sanekaleskandrov.github.io/ru/screenshots/) ·
 [VC3D hardware tests](https://sanekaleskandrov.github.io/vice-city/)
 
