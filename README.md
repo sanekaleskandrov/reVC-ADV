@@ -1,3 +1,9 @@
+# reVC-ADV · M5Stack Cardputer ADV
+
+The [Cardputer port](Cardputer/) lives on `cardputer-adv`. Start with the
+[RAM build notes](Cardputer/reVC-ADV/ram/VC3D.md) and [BinDeck](https://github.com/sanekaleskandrov/BinDeck).
+The original PC project follows below; `miami` tracks the upstream snapshot.
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/Velipetroll/reVC-POTATO_EDITION/refs/heads/miami/Images/logo/logo_1024.png?raw=true" alt="GTA Vice City Potato Edition Logo - AI Optimized reVC Fork" width="200">
 

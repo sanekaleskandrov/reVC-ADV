@@ -1,0 +1,14 @@
+reVC-ADV/BinDeck/
+reVC-ADV/SD/
+__pycache__/
+*.bin
+*.sav
+*.zip
+*.rgb
+*.pcm
+*.test
+reVC-ADV/main/cars.inc
+reVC-ADV/main/fleet.inc
+reVC-ADV/main/interface.inc
+reVC-ADV/main/ground.inc
+reVC-ADV/main/scenedata.inc

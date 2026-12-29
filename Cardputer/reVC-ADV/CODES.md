@@ -1,0 +1,182 @@
+# Чит-коды Cardputer ADV
+
+В игре нажми `\`, набери код латиницей и нажми Enter. Backspace стирает букву, Esc отменяет ввод. В диалогах и меню ввод отключён.
+
+- `PANZER` — Rhino
+- `TRAVELINSTYLE` — Bloodring A
+- `THELASTRIDE` — Romero
+- `ROCKANDROLLCAR` — Love Fist
+- `RUBBISHCAR` — Trashmaster
+- `GETTHEREQUICKLY` — Bloodring B
+- `GETTHEREFAST` — Sabre Turbo
+- `BETTERTHANWALKING` — Caddy
+- `GETTHEREFASTINDEED` — Hotring A
+- `GETTHEREAMAZINGLYFAST` — Hotring B
+- `LOOKLIKELANCE` — Ланс
+- `IWANTBIGTITS` — Кэнди
+- `MYSONISALAWYER` — Кен
+- `ILOOKLIKEHILARY` — Хилари
+- `ROCKANDROLLMAN` — Джезз
+- `ONEARMEDBANDIT` — Фил
+- `IDONTHAVETHEMONEYSONNY` — Сонни
+- `FOXYLITTLETHING` — Мерседес
+- `WELOVEOURDICK` — Дик
+- `CHEATSHAVEBEENCRACKED` — Диас
+- `APLEASANTDAY` — Ясно
+- `ABITDRIEG` — Облачно
+- `CATSANDDOGS` — Дождь
+- `CANTSEEATHING` — Туман
+- `ALOVELYDAY` — Яркое солнце
+- `THUGSTOOLS` — Оружие 1
+- `PROFESSIONALTOOLS` — Оружие 2
+- `NUTTERTOOLS` — Оружие 3
+- `ASPIRINE` — Восстановить здоровье и отремонтировать текущую машину
+- `PRECIOUSPROTECTION` — Восстановить броню
+- `YOUWONTTAKEMEALIVE` — Добавить две звезды
+- `LEAVEMEALONE` — Снять розыск
+- `LIFEISPASSINGMEBY` — Ускорить часы
+- `ONSPEED` — Ускорить игру
+- `BOOOOOORING` — Замедлить игру
+- `WHEELSAREALLINEED` — Только колёса
+- `GRIPISEVERYTHING` — Усилить сцепление
+- `AHAIRDRESSERSCAR` — Розовая краска
+- `IWANTITPAINTEDBLACK` — Чёрная краска
+- `MIAMITRAFFIC` — Ускорить трафик
+- `LOADSOFLITTLETHINGS` — Широкие колёса
+- `BIGBANG` — Уничтожить машины поблизости
+- `STILLLIKEDRESSINGUP` — Следующий костюм
+- `DEEPFRIEDMARSBARS` — Шире
+- `PROGRAMMER` — Тоньше
+- `FIGHTFIGHTFIGHT` — Драки на улице
+- `NOBODYLIKESME` — Агрессивные прохожие
+- `OURGODGIVENRIGHTTOBEARARMS` — Дальняя атака в драках
+- `FANNYMAGNET` — Привлечь прохожих
+- `CHASESTAT` — Таймер розыска
+- `ICANTTAKEITANYMORE` — Гибель и повтор этапа
+- `CERTAINDEATH` — Дым
+- `COMEFLYWITHME` — Взлёт машины на скорости
+- `SEAWAYS` — Езда по воде
+- `AIRSHIP` — Взлёт лодки на скорости
+- `GREENLIGHT` — Зелёный на перекрёстках
+- `CHICKSWITHGUNS` — Вооружённые прохожие женской модели
+- `HOPINGIRL` — Попутчица рядом с машиной
+
+## Дополнительные режимы reVC (адаптация)
+
+- `KANGAROO` — Высокий прыжок (J)
+- `PEDDEBUG` — Счётчик прохожих и упавших NPC
+- `CARSAREHELI` — Машины набирают высоту при нажатии W, пробел снижает
+- `SPIDERCAR` — Машины преодолевают ступени сетки высот
+- `NOSEABEDCHEAT` — Скрыть геометрию ниже уровня воды
+- `WATERLAYERSCHEAT` — Переключать отладочные режимы воды: ближний, дальний, без бликов, светлый, скрыть, обычный
+
+## Бонусный код
+
+- `HESOYAM` — Полное здоровье и броня, ремонт текущего транспорта, +$250 000 в пределах лимита накоплений
+
+## Дополнительные команды порта
+
+Для лодки встань у воды. Если рядом нет места или отсутствует файл, появится CODE UNAVAILABLE.
+
+- `CAR1` — RHINO
+- `CAR2` — BLOODRA
+- `CAR3` — ROMERO
+- `CAR4` — LOVEFIST
+- `CAR5` — TRASH
+- `CAR6` — BLOODRB
+- `CAR7` — SABRETUR
+- `CAR8` — CADDY
+- `CAR9` — HOTRINA
+- `CAR10` — HOTRINB
+- `CAR11` — POLICE
+- `CAR12` — TAXI
+- `CAR13` — LANDSTAL
+- `CAR14` — IDAHO
+- `CAR15` — STINGER
+- `CAR16` — LINERUN
+- `CAR17` — PEREN
+- `CAR18` — FIRETRUK
+- `CAR19` — STRETCH
+- `CAR20` — MANANA
+- `CAR21` — VOODOO
+- `CAR22` — PONY
+- `CAR23` — MULE
+- `CAR24` — CHEETAH
+- `CAR25` — AMBULAN
+- `CAR26` — FBICAR
+- `CAR27` — MOONBEAM
+- `CAR28` — ESPERANT
+- `CAR29` — WASHING
+- `CAR30` — BOBCAT
+- `CAR31` — MRWHOOP
+- `CAR32` — ENFORCER
+- `CAR33` — SECURICA
+- `CAR34` — BANSHEE
+- `CAR35` — BUS
+- `CAR36` — BARRACKS
+- `CAR37` — CUBAN
+- `CAR38` — COACH
+- `CAR39` — CABBIE
+- `CAR40` — STALLION
+- `CAR41` — RUMPO
+- `CAR42` — PACKER
+- `CAR43` — SENTXS
+- `CAR44` — GANGBUR
+- `CAR45` — FLATBED
+- `CAR46` — YANKEE
+- `CAR47` — ZEBRA
+- `CAR48` — TOPFUN
+- `CAR49` — GLENDALE
+- `CAR50` — PATRIOT
+- `CAR51` — HERMES
+- `CAR52` — SABRE
+- `CAR53` — PHEONIX
+- `CAR54` — WALTON
+- `CAR55` — REGINA
+- `CAR56` — COMET
+- `CAR57` — DELUXO
+- `CAR58` — BURRITO
+- `CAR59` — BAGGAGE
+- `CAR60` — KAUFMAN
+- `CAR61` — RANCHER
+- `CAR62` — FBIRANCH
+- `CAR63` — VIRGO
+- `CAR64` — GREENWOO
+- `CAR65` — HOTRING
+- `CAR66` — SANDKING
+- `CAR67` — BLISTAC
+- `CAR68` — BOXVILLE
+- `CAR69` — BENSON
+- `CAR70` — MESA
+- `CAR71` — VICECHEE
+- `BIKE1` — PCJ600
+- `BIKE2` — SANCHEZ
+- `BIKE3` — ANGEL
+- `BIKE4` — FREEWAY
+- `BIKE5` — PIZZABOY
+- `BIKE6` — FAGGIO
+- `BOAT1` — SQUALO
+- `BOAT2` — SPEEDER
+- `BOAT3` — PREDATOR
+- `BOAT4` — JETMAX
+- `BOAT5` — DINGHY
+- `BOAT6` — RIO
+- `BOAT7` — REEFER
+- `BOAT8` — TROPIC
+- `BOAT9` — COASTG
+- `BOAT10` — MARQUIS
+- `AIR1` — HUNTER
+- `AIR2` — MAVERICK
+- `AIR3` — POLMAV
+- `AIR4` — VCNMAV
+- `AIR5` — SPARROW
+- `AIR6` — SEASPAR
+- `AIR7` — SKIMMER
+- `SPECIAL1` — BFINJECT
+- `SPECIAL2` — RCBANDIT
+- `SPECIAL3` — RCBARON
+- `SPECIAL4` — RCRAIDER
+- `SPECIAL5` — RCGOBLIN
+- `SPECIAL6` — CHOPPER
+- `SPECIAL7` — AIRTRAIN
+- `SPECIAL8` — DEADDODO
