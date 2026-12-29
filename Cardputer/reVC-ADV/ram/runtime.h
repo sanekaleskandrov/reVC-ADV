@@ -10,6 +10,7 @@ void* cacheAlloc(size_t);
 void* bootGraphPage(unsigned);
 void traceVC(int);
 bool saveRecord(int,const void*,const void*,bool);
+int systemLocale();
 #define snprintf vc_format
 #define printf(...) ((void)0)
 #define malloc(n) cacheAlloc(n)

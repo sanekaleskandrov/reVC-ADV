@@ -3,6 +3,8 @@
 #include "roadtest.inc"
 #undef printf
 #undef snprintf
+static int localeId;
+int systemLocale(){return localeId;}
 void flushDisplay(int){}
 void progress(int pct){loading(pct);}
 void voiceEvent(int){}
@@ -264,6 +266,11 @@ int main(int argc,char** argv){
     restartStage(Ken);english=true;streetMoney=384;checkpoint();
     english=false;streetMoney=0;
     if(resumeStage()!=Ken||!english||saveSerial!=2||streetMoney!=384)return 21;
+    localeId=2;loadLanguage();
+    if(english||resumeStage()!=Ken||english||saveSerial!=2||streetMoney!=384)return 121;
+    localeId=1;loadLanguage();
+    if(!english||resumeStage()!=Ken||!english||saveSerial!=2||streetMoney!=384)return 122;
+    localeId=0;
     saves[0][57]^=32;
     if(resumeStage()!=243||english||saveSerial!=1||streetMoney!=152)return 22;
     puts("PASS alternating RAM saves, language, corrupt newer sector fallback");

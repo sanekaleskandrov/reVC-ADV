@@ -10,10 +10,10 @@ The SCM command definitions and parameter collector derive from
 See [the port notes](reVC-ADV/README.md) for scope and dependencies. Keep
 the adjacent `BinDeck/loader` headers with this snapshot.
 
-**Source only.** Supply your own game data and prepare `reVC-ADV/SD/VC/`
+**Building from source.** Supply your own game data and prepare `reVC-ADV/SD/VC/`
 locally. The PC installation can be selected with `VC_GAME` for converters
 that support it; check paths in the older conversion scripts first. The
-historic screenshots, PC game, packaged SD data, and private saves are not
+PC game, packaged SD data, and private saves are not
 part of this directory. Generated asset headers are deliberately local:
 run `actors.py` before `fleet.py` for `cars.inc` and `fleet.inc`, `scene.py`
 for `ground.inc` / `scenedata.inc`, and `interface.py` for `interface.inc`.

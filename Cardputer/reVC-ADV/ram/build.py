@@ -14,7 +14,7 @@ work.mkdir(exist_ok=True)
 os.chdir(work)
 src=project/'main'
 deck=project.parent/'BinDeck/loader'
-for name in ['board.h','sd.h','display.h','fat.h','image.h']:
+for name in ['board.h','sd.h','display.h','fat.h','image.h','decklang.h']:
     shutil.copyfile(deck/name,name)
 def tool(name):return tools/('xtensa-esp32s3-elf-'+name+'.exe')
 def run(cmd):subprocess.run(cmd,check=True)
@@ -31,7 +31,7 @@ edit('game.cpp','#define SD_ROOT "SD/"','#define SD_ROOT "/"')
 edit('game.cpp','#include "game.h"','#include "game.h"\n#include "runtime.h"')
 edit('game.h','#ifdef ESP_PLATFORM','#if defined(ESP_PLATFORM) || defined(VC_RAM)')
 edit('story.inc','|| defined(TEST_SAVE)','|| defined(TEST_SAVE) || defined(VC_RAM)')
-edit('story.inc','        fclose(fp);\n        if(ok&&c.serial>saveSerial)', '''        if(slot>=2&&ok&&c.serial>saveSerial){
+edit('story.inc','        fclose(fp);\n        if(ok&&c.serial>saveSerial)', '''        if(!systemLocale()&&slot>=2&&ok&&c.serial>saveSerial){
             uint32 lang;
             if(bulkRead(fp,&lang,4,512*(slot-2)+176)){
                 if(!memcmp(&lang,"VCRU",4))english=false;
@@ -40,6 +40,12 @@ edit('story.inc','        fclose(fp);\n        if(ok&&c.serial>saveSerial)', '''
         }
         fclose(fp);
         if(ok&&c.serial>saveSerial)''')
+edit('frontend.inc','static void loadLanguage(){','''static void loadLanguage(){
+    if(int lang=systemLocale()){
+        uint32 header;
+        english=lang==1&&readEnglish(&header,4,0);
+        return;
+    }''')
 edit('story.inc','for(int slot=0;slot<2;slot++){\n        FILE* fp=openData(savePath(slot));','''for(int slot=0;slot<4;slot++){
         FILE* fp=openData(slot<2?savePath(slot):"ramvc.sav");
         if(slot>=2&&fp&&fseek(fp,512*(slot-2),SEEK_SET)){fclose(fp);continue;}''')

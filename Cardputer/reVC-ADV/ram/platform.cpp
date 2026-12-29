@@ -72,6 +72,8 @@ static bool readMany(uint32_t first,uint8_t* out,unsigned n){
     return k==n&&r==0&&busy<64000;
 }
 #include "fat.h"
+#include "decklang.h"
+int localeId;
 #include "display.h"
 void present(){
     low(SELECT);low(DC);REG(lcdBus+0x98)=0x2c;transfer(lcdBus,8);high(DC);
@@ -96,6 +98,7 @@ Extent runs[192];
 Stream streams[14];
 unsigned used,runCount;
 bool indexDir(uint32_t c,int depth){
+    if(depth==0)localeId=deckLanguage();
     for(unsigned hops=0;clusterOK(c)&&hops<64;hops++,c=next(c)){
         for(unsigned j=0;j<spc;j++){
             if(!sector(lba(c)+j,chunk))return false;
@@ -148,6 +151,7 @@ void status(const char* label,int n){
     strcat(msg," ");decimal(msg+strlen(msg),n);usb(msg);
 }
 }
+int systemLocale(){return localeId;}
 extern "C" FILE* fopen(const char* path,const char* mode){
     if(*mode!='r'||strncmp(path,"/games/VC/",10))return nullptr;
     for(unsigned i=0;i<used;i++)if(equal(assets[i].name,path+10)){

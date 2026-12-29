@@ -7,7 +7,8 @@ VC3D is a handheld adaptation of Vice City that runs from RAM through
 draws the city, animated characters and vehicles in 3D. The game streams
 geometry, animation and audio from the card while you play.
 
-**[Source release](https://github.com/sanekaleskandrov/reVC-ADV/releases/latest)** ·
+**[Standalone VC3D project](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV)** ·
+[Source release](https://github.com/sanekaleskandrov/reVC-ADV/releases/latest) ·
 [Cardputer source](Cardputer/) ·
 [Установка и управление на русском](Cardputer/reVC-ADV/ram/VC3D.md) ·
 [Cheat codes](Cardputer/reVC-ADV/CODES.md)
@@ -20,6 +21,7 @@ geometry, animation and audio from the card while you play.
 
 These are framebuffer captures from a **real Cardputer ADV**, enlarged 3×.
 The FPS counter shows the rate at the moment each frame was captured.
+[All 15 device screenshots](Cardputer/screens/)
 
 ## What runs on the handheld
 
@@ -33,6 +35,10 @@ The FPS counter shows the rate at the moment each frame was captured.
   Geometry, collisions, routes and mission scripts are simplified for the ESP32-S3.
 
 ## Play on a prepared card
+
+The [DeckDuo store](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store)
+can install VC3D and its data together from your two local ZIPs. The RAM build
+reads the launcher language at startup and keeps existing saves.
 
 The GitHub release contains **source code and conversion tools**. For a first
 installation, prepare the data from your own PC copy of Vice City using the
